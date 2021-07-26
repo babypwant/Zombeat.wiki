@@ -1,1 +1,1 @@
-in progress
+![Database Schema](https://github.com/babypwant/LeetcodePractice/blob/6faad32585a919f97641a957aaa692e2b52643f7/capstone%20diagram.PNG)
