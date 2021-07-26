@@ -1,0 +1,1 @@
+![Wire frame](https://github.com/babypwant/LeetcodePractice/blob/d3540ff6496c3e30d5914f60dc659ddac34d5a53/wireframe.jpg)
