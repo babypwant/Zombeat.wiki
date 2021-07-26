@@ -1,0 +1,41 @@
+- Users
+      - `GET /api/users`
+    - Returns all information about all users.
+      - `POST /api/user/id`
+    - Returns id of specific user.
+
+- Sessions
+      - `GET /api/auth`
+    - Returns information of the logged in user.
+      - `POST /api/auth/signup`
+    - Sign up a new user.
+      - `POST /api/auth/login`
+    - Logs in a user with correct credentials.
+      - `DELETE /api/auth`
+    - Logs out a user back to the splash page.
+
+- Playlists
+      - `GET /api/playlists/:id`
+    - Returns all songs added to playlists.
+      - `POST /api/playlist/:id`
+    - Adds a song to playlist
+      - `PUT /api/playlist/:id`
+    - Removes song from playlist.
+      - `DELETE /api/playlist/:id`
+    - Deletes playlist from database.
+
+- Song
+      - `GET /api/song/:id`
+    - Returns song information including artists name, album, and duration.
+      - `POST /api/song/:id`
+    - Adds song to playlist using its song id.
+
+- Sleep timer
+      - `GET /api/sleep/:id`
+    - Returns all sleep timers you have setup.
+      - `POST /api/sleep/:id`
+    - Creates a new sleep timer where required inputs are asked for.
+      - `PUT /api/sleep/:id`
+    - Can edit the sleep criteria of the sleep timer such as duration or specific time.
+      - `DELETE /api/playlist/:id`
+    - Deletes the sleep timer from the database.
